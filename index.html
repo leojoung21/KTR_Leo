@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KTR 구간 계산기 (PWA)</title>
+
+  <!-- PWA 관련 -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="icon-192.png">
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("service-worker.js");
+      });
+    }
+  </script>
+</head>
+<body>
+  <h1>📈 KTR 구간 계산기 (PWA)</h1>
+  <p>이 버전은 홈 화면에 추가하면 앱처럼 실행됩니다.</p>
+  <p>실제 계산 기능은 기존 HTML에 합치면 됩니다.</p>
+</body>
+</html>
